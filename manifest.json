@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Akiva Highlighter",
+  "version": "1.0",
+  "description": "Highlights the word 'Akiva' in red on Etsy.com and adds pulsing animation when typing it",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.etsy.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ]
+}

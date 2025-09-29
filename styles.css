@@ -1,0 +1,301 @@
+/* Akiva Highlighter Styles */
+
+/* Highlight the word "Akiva" in red */
+.akiva-highlight {
+  background-color: #ff0000 !important;
+  color: #ffffff !important;
+  font-weight: bold !important;
+  padding: 2px 4px !important;
+  border-radius: 3px !important;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5) !important;
+  box-shadow: 0 0 5px rgba(255, 0, 0, 0.5) !important;
+}
+
+/* Pulsing animation for input fields */
+.akiva-pulse {
+  animation: akivaPulse 0.5s ease-in-out !important;
+  border: 2px solid #ff0000 !important;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.8) !important;
+}
+
+/* Keep red border after pulse animation */
+.akiva-danger-input {
+  border: 2px solid #ff0000 !important;
+  box-shadow: 0 0 5px rgba(255, 0, 0, 0.5) !important;
+  background-color: rgba(255, 0, 0, 0.05) !important;
+}
+
+@keyframes akivaPulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 5px rgba(255, 0, 0, 0.5);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 0, 0, 1);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 5px rgba(255, 0, 0, 0.5);
+  }
+}
+
+/* Additional warning styles for better visibility */
+.akiva-highlight::before {
+  content: "⚠️ ";
+  font-size: 0.8em;
+}
+
+/* Prevent emoji spam by avoiding nested highlights */
+.akiva-highlight .akiva-highlight {
+  background-color: inherit !important;
+  color: inherit !important;
+  font-weight: inherit !important;
+  padding: inherit !important;
+  border-radius: inherit !important;
+  text-shadow: inherit !important;
+  box-shadow: inherit !important;
+}
+
+.akiva-highlight .akiva-highlight::before {
+  content: none !important;
+}
+
+/* Ensure the highlighting is visible on all backgrounds */
+.akiva-highlight {
+  position: relative !important;
+  z-index: 1000 !important;
+}
+
+/* Make sure the pulse animation is smooth */
+.akiva-pulse {
+  transition: all 0.3s ease !important;
+}
+
+/* Etsy Message Layout Restructuring Styles */
+.akiva-restructured-layout {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100vh !important;
+  position: relative !important;
+}
+
+.akiva-user-info-footer {
+  background: #f8f9fa !important;
+  border-top: 1px solid #e1e5e9 !important;
+  padding: 8px 16px !important;
+  margin-top: auto !important;
+  order: 2 !important;
+  position: sticky !important;
+  bottom: 0 !important;
+  z-index: 100 !important;
+  max-height: 60px !important;
+  overflow: hidden !important;
+}
+
+.akiva-compact-user-info {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  font-size: 12px !important;
+  color: #6b7280 !important;
+}
+
+.akiva-compact-user-info img {
+  width: 24px !important;
+  height: 24px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+}
+
+.akiva-compact-user-info span:first-of-type {
+  font-weight: 500 !important;
+  color: #374151 !important;
+}
+
+.akiva-compact-user-info span:last-of-type {
+  font-size: 11px !important;
+  color: #9ca3af !important;
+}
+
+.akiva-expanded-reply {
+  flex: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  background: white !important;
+  border: 1px solid #e1e5e9 !important;
+  border-radius: 8px !important;
+  margin: 16px !important;
+  padding: 16px !important;
+  order: 1 !important;
+  min-height: 400px !important;
+}
+
+.akiva-reply-controls {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  margin-top: 12px !important;
+  padding-top: 12px !important;
+  border-top: 1px solid #e1e5e9 !important;
+}
+
+/* Enhanced reply textarea styling */
+.akiva-expanded-reply textarea {
+  flex: 1 !important;
+  min-height: 300px !important;
+  resize: vertical !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 4px !important;
+  padding: 12px !important;
+  font-family: inherit !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+  background: white !important;
+}
+
+.akiva-expanded-reply textarea:focus {
+  outline: none !important;
+  border-color: #f16521 !important;
+  box-shadow: 0 0 0 2px rgba(241, 101, 33, 0.1) !important;
+}
+
+/* Button styling for reply controls */
+.akiva-reply-controls button {
+  border-radius: 4px !important;
+  padding: 8px 16px !important;
+  cursor: pointer !important;
+  font-weight: 500 !important;
+  transition: all 0.2s ease !important;
+}
+
+.akiva-reply-controls button:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Left controls styling (Upload, Discount, Quick Reply) */
+.akiva-left-controls {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+.akiva-left-controls button {
+  background: #f3f4f6 !important;
+  border: 1px solid #d1d5db !important;
+  color: #374151 !important;
+  padding: 8px 12px !important;
+  min-width: 40px !important;
+  height: 40px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.akiva-left-controls button:hover {
+  background: #e5e7eb !important;
+  border-color: #9ca3af !important;
+}
+
+/* Etsy icon styling */
+.akiva-left-controls .etsy-icon {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.akiva-left-controls .etsy-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: currentColor !important;
+}
+
+/* Send button */
+.akiva-reply-controls button:last-child {
+  background: #f16521 !important;
+  color: white !important;
+  border: none !important;
+  padding: 8px 24px !important;
+  font-weight: 500 !important;
+}
+
+.akiva-reply-controls button:last-child:hover {
+  background: #d55a1a !important;
+}
+
+/* Ensure the restructured layout works on different screen sizes */
+@media (max-width: 768px) {
+  .akiva-expanded-reply {
+    margin: 8px !important;
+    padding: 12px !important;
+  }
+
+  .akiva-user-info-footer {
+    padding: 12px !important;
+  }
+
+  .akiva-expanded-reply textarea {
+    min-height: 200px !important;
+  }
+}
+
+/* Override any existing Etsy styles that might interfere */
+.akiva-restructured-layout * {
+  box-sizing: border-box !important;
+}
+
+/* Ensure proper z-index for the restructured elements */
+.akiva-user-info-footer {
+  z-index: 1000 !important;
+}
+
+.akiva-expanded-reply {
+  z-index: 999 !important;
+}
+
+/* Simple reply area for fallback restructuring */
+.akiva-simple-reply {
+  background: white !important;
+  border: 2px solid #f16521 !important;
+  border-radius: 8px !important;
+  padding: 16px !important;
+  margin: 16px !important;
+  min-height: 300px !important;
+}
+
+.akiva-simple-reply textarea {
+  width: 100% !important;
+  min-height: 250px !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 4px !important;
+  padding: 12px !important;
+  font-family: inherit !important;
+  font-size: 14px !important;
+  resize: vertical !important;
+  background: white !important;
+}
+
+.akiva-simple-reply textarea:focus {
+  outline: none !important;
+  border-color: #f16521 !important;
+  box-shadow: 0 0 0 2px rgba(241, 101, 33, 0.1) !important;
+}
+
+.akiva-simple-reply button {
+  background: #f16521 !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 4px !important;
+  padding: 8px 24px !important;
+  cursor: pointer !important;
+  margin-top: 12px !important;
+  font-weight: 500 !important;
+  transition: all 0.2s ease !important;
+}
+
+.akiva-simple-reply button:hover {
+  background: #d55a1a !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
